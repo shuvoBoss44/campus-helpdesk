@@ -66,4 +66,4 @@ Select the appropriate priority level when submitting your request. For emergenc
 
 ---
 
-_Campus Helpdesk — Connecting students with the support they need._
+
